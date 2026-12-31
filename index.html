@@ -1,17 +1,23 @@
-<h1>SEE Lab @ Dartmouth</h1>
-<p><i>Teaching Machines to See and Feel</i></p>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="SEE Lab at Dartmouth College. Teaching Machines to See and Feel."><title>SEE Lab · Dartmouth College</title><link rel="icon" href="assets/see-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap header"><a class="brand" href="#home"><img src="assets/wordmark-light.svg" alt="SEE Lab"></a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#people">People</a><a href="#life">Life at SEE</a><a href="#join">Join Us</a></nav></div></header>
+<main id="home">
+<section class="hero wrap"><div class="hero-text"><p class="affiliation">Dartmouth College · Department of Computer Science</p><h1>Teaching Machines<br><em>to See and Feel</em></h1><p class="intro">We explore how machines can understand visual stories, reason across modalities, and preserve human context.</p></div></section>
+<section class="reel-section" aria-labelledby="reel-title">
+  <div class="wrap reel-heading"><div><h2 id="reel-title">Life in motion</h2><p>Research, people, and moments from the lab.</p></div><div class="reel-actions"><button id="reel-pause" type="button" aria-pressed="false">Pause motion</button><a href="#life">View all activities</a></div></div>
+  <div class="reel-viewport" id="reel-viewport"><canvas id="reel-ribbon" aria-hidden="true"></canvas><div id="reel-track" class="reel-track" aria-label="Recent lab and research activities"></div></div>
 
-<p>
-SEE Lab develops socially and emotionally intelligent AI systems for
-computer vision, multimodal learning, video understanding, accessibility,
-and privacy-preserving AI.
-</p>
-
-<h2>People</h2>
-<p>Coming soon.</p>
-
-<h2>Publications</h2>
-<p>Coming soon.</p>
-
-<h2>Contact</h2>
-<p>SouYoung Jin, Department of Computer Science, Dartmouth College</p>
+</section>
+<section id="philosophy" class="philosophy wrap" aria-labelledby="philosophy-title">
+  <div><p class="philosophy-label">Our philosophy</p><h2 id="philosophy-title">Beyond seeing.<br><em>Toward understanding the world through human eyes.</em></h2></div>
+  <p class="philosophy-description">We build AI that goes beyond visual recognition to understand stories, emotions, and the richness of human experience.</p>
+</section>
+<section id="research" class="section wrap"><div class="section-head"><h2>Research</h2></div><div class="research-grid"><article><h3>Understanding visual stories</h3><p>We study characters, events, and context across long videos, moving beyond individual frames.</p><a href="#publications">StoryTeller</a></article><article><h3>Reasoning and accessibility</h3><p>We develop grounded multimodal reasoning and methods that make visual stories accessible to more people.</p><a href="#publications">CRYSTAL</a></article><article><h3>Privacy-preserving visual AI</h3><p>We investigate how to protect sensitive visual content while retaining meaningful information.</p><a href="#publications">Unsafe2Safe · Mask2Safe</a></article></div></section>
+<section id="life" class="tint"><div class="section wrap"><div class="section-head"><h2>Life at SEE</h2></div><div class="tabs" role="group" aria-label="Activity view"><button data-mode="all" class="active" aria-pressed="true">Activity timeline</button><button data-mode="photos" aria-pressed="false">Photo album</button><button data-mode="videos" aria-pressed="false">Videos</button></div><div class="life-tools"><label for="category">Category</label><select id="category"><option value="all">All activities</option></select></div><div id="activities" class="activity-grid"></div><p id="activity-empty" hidden></p></div></section>
+<section id="people" class="section wrap"><div class="section-head"><h2>People</h2></div><h3 class="group-title">Faculty</h3><div id="faculty" class="people-grid"></div><h3 class="group-title">Current members <span id="current-count"></span></h3><div id="current" class="people-grid"></div><h3 class="group-title">Alumni <span id="alumni-count"></span></h3><div id="alumni" class="alumni-grid"></div></section>
+<section id="publications" class="tint"><div class="section wrap"><div class="section-head"><h2>Selected publications</h2><a href="https://souyoungjin.github.io/">Full list on Prof. Jin's site</a></div><div class="pub-tools"><label for="search">Search papers</label><input id="search" type="search" placeholder="Title, author, or topic"><label for="year">Year</label><select id="year"><option value="all">All years</option></select></div><div id="papers"></div><p id="paper-empty" hidden>No matching publications.</p></div></section>
+<section id="join" class="section wrap"><div class="section-head"><h2>Join us</h2></div><div class="join-grid"><div><h3>Interested in research?</h3><p>We welcome motivated Dartmouth students interested in video understanding, multimodal learning, accessibility, and responsible visual AI.</p><a class="inline-link" href="https://forms.gle/ZvE29T58PMcjsQEJA">Research interest form</a></div><div><h3>Prospective Ph.D. students</h3><p>Learn more about the research and admissions process through Prof. Jin's personal website.</p><a class="inline-link" href="https://souyoungjin.github.io/">Faculty website</a></div></div></section>
+<section id="brand" class="section wrap"><div class="section-head"><h2>Lab resources</h2></div><div class="brand-resource"><img src="assets/cinematic-wordmark/See_Cinematic_Light_Slogan.svg" alt="SEE Lab logo"><div><h3>Brand kit</h3><p>Logo files, poster-ready graphics, presentation template, and usage guide.</p><a class="inline-link" href="assets/SEE_Lab_Brand_Kit_v1.0.zip" download>Download the original brand kit (legacy logo)</a><br><a class="inline-link" href="assets/SEE_Cinematic_Wordmark.zip" download>Download the current See logo (SVG, PDF, PNG)</a></div></div></section>
+</main><footer class="wrap"><div><strong>SEE Lab</strong><p>Department of Computer Science<br>Dartmouth College · Hanover, New Hampshire</p></div><div><a href="https://souyoungjin.github.io/">SouYoung Jin</a><br><a href="https://github.com/SEE-AI-Lab" target="_blank" rel="noopener">Lab GitHub</a></div></footer>
+<dialog id="photo-dialog"><button aria-label="Close photo" id="close-photo">Close</button><img id="large-photo" alt=""><p id="photo-caption"></p></dialog>
+<script src="content.js"></script><script src="script.js"></script></body></html>
